@@ -20,7 +20,7 @@
   },
   "packageManager": "pnpm@10.34.9",
   "devDependencies": {
-    "@nuxt/eslint": "^0.6.0",
+    "@nuxt/eslint": "^1.17.0",
     "eslint": "^9.12.0",
     "eslint-config-prettier": "^9.1.0",
     "husky": "^9.1.6",
@@ -35,7 +35,8 @@
   },
   "pnpm": {
     "overrides": {
-      "minimatch@>=10 <11": "^11.0.1"
+      "tar@>=7 <8": "8.0.2",
+      "minimatch@>=9 <11": "^11.0.10"
     }
   }
 }
